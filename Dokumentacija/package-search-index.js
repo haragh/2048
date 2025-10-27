@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"grafika"},{"l":"konzola"},{"l":"logika"},{"l":"main"}];updateSearchResults();

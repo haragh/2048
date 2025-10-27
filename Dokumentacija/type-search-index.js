@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"grafika","l":"GUI"},{"p":"konzola","l":"Konzola"},{"p":"logika","l":"Logika"},{"p":"main","l":"Main"}];updateSearchResults();
